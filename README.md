@@ -1,6 +1,6 @@
 # Task Management API
 
-A REST API for managing projects and tasks.
+This project is a REST API for managing projects and tasks using Node.js, Express, and SQLite. The original system allowed anyone to access all data, which was a security issue. I added user authentication so users now have to register and log in, and they can only access their own projects and tasks.
 
 ## Setup
 
@@ -8,11 +8,18 @@ A REST API for managing projects and tasks.
    ```bash
    npm install
    ```
+   create a .env file
+     DB_NAME=task_management.db
+     DB_TYPE=sqlite
+     NODE_ENV=development
+     PORT=3000
+
 
 2. Create the database:
     ```bash
     npm run setup
     ```
+
 
 3. Seed with sample data:
     ```bash
